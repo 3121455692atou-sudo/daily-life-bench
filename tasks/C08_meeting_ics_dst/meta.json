@@ -1,0 +1,11 @@
+{
+  "id": "C08",
+  "slug": "meeting_ics_dst",
+  "title": "跨三个时区约会（夏令时那一周）",
+  "category": "办公",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["会议时间.txt"],
+  "parametrized": true
+}

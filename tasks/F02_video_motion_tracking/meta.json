@@ -1,0 +1,11 @@
+{
+  "id": "F02",
+  "slug": "video_motion_tracking",
+  "title": "仓储分拣监控轨迹追踪",
+  "category": "多模态",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["分拣核对.txt"],
+  "parametrized": true
+}

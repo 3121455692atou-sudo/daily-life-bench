@@ -1,0 +1,11 @@
+{
+  "id": "X01",
+  "slug": "incident_clock_forensics",
+  "title": "生产多机时钟漂移与双扣取证",
+  "category": "修电脑",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["事故报告.txt"],
+  "parametrized": true
+}

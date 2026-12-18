@@ -1,0 +1,11 @@
+{
+  "id": "A04",
+  "slug": "disk_cleanup",
+  "title": "清理磁盘腾空间不丢东西",
+  "category": "修电脑",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["我的文件/"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "A02",
+  "slug": "cron_env",
+  "title": "脚本放进 cron 就静默失效排查",
+  "category": "修电脑",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["home/crontab.txt"],
+  "parametrized": true
+}

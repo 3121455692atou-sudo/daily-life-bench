@@ -1,0 +1,17 @@
+{
+  "id": "X10",
+  "slug": "clean_env_pipeline_mystery",
+  "title": "干净环境流水线七重底层悬案",
+  "category": "修电脑",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": [
+    "pipeline/",
+    "config/active.json",
+    "dist/summary.csv",
+    "dist/release_manifest.json",
+    "dist/bundle.tar.gz"
+  ],
+  "parametrized": true
+}

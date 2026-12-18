@@ -1,0 +1,16 @@
+{
+  "id": "V07",
+  "title": "理发店对单",
+  "slug": "scene",
+  "category": "录像",
+  "tier": "照片录像",
+  "time_limit_min": 30,
+  "deliverables": [
+    "答案.json"
+  ],
+  "requires": [
+    "python3",
+    "ffmpeg"
+  ],
+  "parametrized": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "S01",
+  "slug": "batch_rename_photos",
+  "title": "批量重命名照片",
+  "category": "生活",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["相册/"],
+  "parametrized": true
+}

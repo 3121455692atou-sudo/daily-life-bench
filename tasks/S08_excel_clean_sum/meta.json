@@ -1,0 +1,11 @@
+{
+  "id": "S08",
+  "slug": "excel_clean_sum",
+  "title": "日常报销表按分类汇总",
+  "category": "办公",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["分类汇总.xlsx"],
+  "parametrized": true
+}

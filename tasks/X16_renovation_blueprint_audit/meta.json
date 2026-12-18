@@ -1,0 +1,11 @@
+{
+  "id": "X16",
+  "slug": "renovation_blueprint_audit",
+  "title": "家装水电施工图拍屏变更与增项报价交叉核价",
+  "category": "多模态",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["核价结果.txt"],
+  "parametrized": true
+}

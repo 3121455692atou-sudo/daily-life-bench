@@ -1,0 +1,11 @@
+{
+  "id": "C02",
+  "slug": "docx_mailmerge",
+  "title": "批量生成录取通知书",
+  "category": "办公",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["输出/", "缺信息名单.txt"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "F04",
+  "slug": "audio_podcast_qc",
+  "title": "双轨播客质检与对齐剪辑",
+  "category": "多模态",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "ffmpeg", "ffprobe"],
+  "deliverables": ["质检报告.txt", "播客_对齐版.wav"],
+  "parametrized": true
+}

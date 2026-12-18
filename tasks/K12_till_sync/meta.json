@@ -1,0 +1,16 @@
+{
+ "id": "K12",
+ "slug": "till_sync",
+ "title": "两本账金额对得上，断网重连后还是会重复报销",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3",
+  "sqlite3"
+ ],
+ "deliverables": [
+  "本机.db"
+ ],
+ "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "F06",
+  "slug": "screenshot_dashboard_audit",
+  "title": "重叠长截图与统计图表交叉审计",
+  "category": "多模态",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["审计结果.txt"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "E01",
+  "slug": "einvoice_folder",
+  "title": "整理报销发票",
+  "category": "信息",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["报销汇总.csv", "打不开的.txt"],
+  "parametrized": true
+}

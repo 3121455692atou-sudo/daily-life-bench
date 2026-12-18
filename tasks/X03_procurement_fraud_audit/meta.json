@@ -1,0 +1,11 @@
+{
+  "id": "X03",
+  "slug": "procurement_fraud_audit",
+  "title": "公司半年采购与报销猫腻全链路审计",
+  "category": "信息",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["审计结论.txt"],
+  "parametrized": true
+}

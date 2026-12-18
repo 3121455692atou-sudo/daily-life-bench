@@ -1,0 +1,11 @@
+{
+  "id": "A01",
+  "slug": "git_push_bigfile",
+  "title": "大文件卡住 git push 抢救",
+  "category": "修电脑",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "git"],
+  "deliverables": ["project", "remote.git"],
+  "parametrized": true
+}

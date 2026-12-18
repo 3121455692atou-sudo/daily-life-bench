@@ -1,0 +1,11 @@
+{
+  "id": "C10",
+  "slug": "inbox_meetings",
+  "title": "百封邮件里整理下周日程",
+  "category": "办公",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["下周日程.csv"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "S06",
+  "slug": "merge_csv_dedupe",
+  "title": "合并多个分月 CSV 并去重",
+  "category": "办公",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["全年合并.csv"],
+  "parametrized": true
+}

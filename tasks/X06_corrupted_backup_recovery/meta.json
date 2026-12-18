@@ -1,0 +1,11 @@
+{
+  "id": "X06",
+  "slug": "corrupted_backup_recovery",
+  "title": "断电损坏数据库与归档底层抢救",
+  "category": "修电脑",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["恢复订单.csv", "抢救汇总.txt"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "S02",
+  "slug": "csv_encoding_utf8",
+  "title": "批量把 GBK 表格转为 UTF-8",
+  "category": "办公",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["转换后/"],
+  "parametrized": true
+}

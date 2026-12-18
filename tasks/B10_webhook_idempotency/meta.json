@@ -1,0 +1,11 @@
+{
+  "id": "B10",
+  "slug": "webhook_idempotency",
+  "title": "支付回调重复入账与乱序退款修复",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["pay/webhook.py", "pay/db.py"],
+  "parametrized": true
+}

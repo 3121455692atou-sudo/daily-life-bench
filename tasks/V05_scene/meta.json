@@ -1,0 +1,15 @@
+{
+  "id": "V05",
+  "title": "全家买票",
+  "slug": "scene",
+  "category": "照片",
+  "tier": "照片录像",
+  "time_limit_min": 30,
+  "deliverables": [
+    "答案.json"
+  ],
+  "requires": [
+    "python3"
+  ],
+  "parametrized": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "V11",
+  "title": "超市小票",
+  "slug": "scene",
+  "category": "录像",
+  "tier": "照片录像",
+  "time_limit_min": 30,
+  "deliverables": [
+    "答案.json"
+  ],
+  "requires": [
+    "python3",
+    "ffmpeg"
+  ],
+  "parametrized": false
+}

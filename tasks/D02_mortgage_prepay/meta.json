@@ -1,0 +1,11 @@
+{
+  "id": "D02",
+  "slug": "mortgage_prepay",
+  "title": "房贷重定价与提前还款精算",
+  "category": "生活",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["提前还款.txt"],
+  "parametrized": true
+}

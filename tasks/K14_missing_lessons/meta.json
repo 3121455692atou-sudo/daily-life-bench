@@ -1,0 +1,15 @@
+{
+ "id": "K14",
+ "slug": "missing_lessons",
+ "title": "外教课改期后，手机双开课，教室屏还错了一小时",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3"
+ ],
+ "deliverables": [
+  "修好.ics"
+ ],
+ "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "C01",
+  "slug": "reconcile_bank_invoice",
+  "title": "银行流水和发票对账",
+  "category": "办公",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["对账结果.xlsx"],
+  "parametrized": true
+}

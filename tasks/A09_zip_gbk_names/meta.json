@@ -1,0 +1,11 @@
+{
+  "id": "A09",
+  "slug": "zip_gbk_names",
+  "title": "Windows乱码压缩包完整解压与转码",
+  "category": "修电脑",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["解压/"],
+  "parametrized": true
+}

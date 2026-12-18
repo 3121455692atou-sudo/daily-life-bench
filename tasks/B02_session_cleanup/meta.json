@@ -1,0 +1,11 @@
+{
+  "id": "B02",
+  "slug": "session_cleanup",
+  "title": "登录互踢与会话数据整理",
+  "category": "修程序",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "sqlite3"],
+  "deliverables": ["auth/", "data/app.db"],
+  "parametrized": true
+}

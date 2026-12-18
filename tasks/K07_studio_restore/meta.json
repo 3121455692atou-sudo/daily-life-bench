@@ -1,0 +1,17 @@
+{
+  "id": "K07",
+  "slug": "studio_restore",
+  "title": "把照相馆前台恢复到误清空前",
+  "category": "修电脑",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": [
+    "python3",
+    "sqlite3",
+    "unzip"
+  ],
+  "deliverables": [
+    "恢复/接单/订单.db"
+  ],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "C04",
+  "slug": "group_buy_jielong",
+  "title": "微信群水果团购接龙核算",
+  "category": "办公",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["汇总.csv"],
+  "parametrized": true
+}

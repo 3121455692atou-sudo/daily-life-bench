@@ -1,0 +1,11 @@
+{
+  "id": "A05",
+  "slug": "nginx_log_night",
+  "title": "半夜网站卡顿查日志",
+  "category": "修电脑",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["排查结果.txt"],
+  "parametrized": true
+}

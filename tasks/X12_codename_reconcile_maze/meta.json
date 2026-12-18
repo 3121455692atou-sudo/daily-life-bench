@@ -1,0 +1,11 @@
+{
+  "id": "X12",
+  "slug": "codename_reconcile_maze",
+  "title": "300+文件零规则书跨频道绰号与隐蔽矛盾项目结算",
+  "category": "办公",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["结项尾款.csv"],
+  "parametrized": true
+}

@@ -1,0 +1,17 @@
+{
+  "id": "K06",
+  "slug": "shop_import",
+  "title": "进货后扫码串货，周报少了几笔",
+  "category": "修电脑",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": [
+    "python3",
+    "sqlite3"
+  ],
+  "deliverables": [
+    "门店.db",
+    "进价更新.sql"
+  ],
+  "parametrized": true
+}

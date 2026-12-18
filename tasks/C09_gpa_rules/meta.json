@@ -1,0 +1,11 @@
+{
+  "id": "C09",
+  "slug": "gpa_rules",
+  "title": "班级绩点排名和奖学金资格",
+  "category": "办公",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["绩点排名.csv"],
+  "parametrized": true
+}

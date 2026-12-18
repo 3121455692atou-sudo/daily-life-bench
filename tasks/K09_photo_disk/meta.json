@@ -1,0 +1,15 @@
+{
+ "id": "K09",
+ "slug": "photo_disk",
+ "title": "旧冲印机能打开订单，打出来的却是另一班的照片清单",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3"
+ ],
+ "deliverables": [
+  "恢复.img"
+ ],
+ "parametrized": true
+}

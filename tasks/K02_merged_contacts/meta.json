@@ -1,0 +1,15 @@
+{
+ "id": "K02",
+ "slug": "merged_contacts",
+ "title": "三台设备各改过客户联系人，合起来天天串号",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3"
+ ],
+ "deliverables": [
+  "客户.vcf"
+ ],
+ "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "B01",
+  "slug": "ledger_timezone",
+  "title": "月底记账报表对不上",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["ledger/"],
+  "parametrized": true
+}

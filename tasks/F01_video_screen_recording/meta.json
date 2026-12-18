@@ -1,0 +1,11 @@
+{
+  "id": "F01",
+  "slug": "video_screen_recording",
+  "title": "操作录屏瞬态报错排查",
+  "category": "多模态",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["视频排查.txt"],
+  "parametrized": true
+}

@@ -1,0 +1,16 @@
+{
+ "id": "K13",
+ "slug": "office_rename",
+ "title": "客户更名以后，合同和报价单都打不开",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3"
+ ],
+ "deliverables": [
+  "今天/合同.docx",
+  "今天/报价.xlsx"
+ ],
+ "parametrized": true
+}

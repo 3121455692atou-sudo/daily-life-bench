@@ -1,0 +1,11 @@
+{
+  "id": "X07",
+  "slug": "video_occluded_audiovisual",
+  "title": "抗干扰遮挡与音画同步分拣核对",
+  "category": "多模态",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["分拣验收.txt"],
+  "parametrized": true
+}

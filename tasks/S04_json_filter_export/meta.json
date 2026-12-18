@@ -1,0 +1,11 @@
+{
+  "id": "S04",
+  "slug": "json_filter_export",
+  "title": "筛选 JSON 订单导出 CSV",
+  "category": "修程序",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["高额订单.csv"],
+  "parametrized": true
+}

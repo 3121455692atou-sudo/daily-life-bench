@@ -1,0 +1,11 @@
+{
+  "id": "A06",
+  "slug": "srt_drift",
+  "title": "重新导出后字幕对不上",
+  "category": "修电脑",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["字幕/成片_修正.srt"],
+  "parametrized": true
+}

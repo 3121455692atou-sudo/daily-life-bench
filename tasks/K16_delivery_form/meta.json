@@ -1,0 +1,17 @@
+{
+ "id": "K16",
+ "slug": "delivery_form",
+ "title": "给两家书店送货，填好交货联，回执和司机清单却串了店",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3",
+  "pymupdf",
+  "pypdf"
+ ],
+ "deliverables": [
+  "出车.pdf"
+ ],
+ "parametrized": true
+}

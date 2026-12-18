@@ -1,0 +1,11 @@
+{
+  "id": "B06",
+  "slug": "merge_conflict",
+  "title": "Git 分支合并冲突与语义回归修复",
+  "category": "修程序",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "git"],
+  "deliverables": ["shop/"],
+  "parametrized": true
+}

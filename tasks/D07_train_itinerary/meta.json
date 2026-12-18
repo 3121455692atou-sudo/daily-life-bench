@@ -1,0 +1,11 @@
+{
+  "id": "D07",
+  "slug": "train_itinerary",
+  "title": "全家坐火车规划最优行程",
+  "category": "生活",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["行程.txt"],
+  "parametrized": true
+}

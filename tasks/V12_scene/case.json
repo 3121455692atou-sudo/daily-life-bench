@@ -1,0 +1,54 @@
+{
+  "id": "V12",
+  "files": {
+    "选片.mp4": [
+      27826426,
+      "f4bfb19624a303c706718c183c536a1cc6b302534a3cc805202c64abfd3fbb63"
+    ],
+    "样片.jpg": [
+      1245279,
+      "b0fea9bf9fe0d1c2b772f32da30df4ddc2f1731429b948a1abd53dc583db0c3a"
+    ]
+  },
+  "empty": {
+    "文件名": []
+  },
+  "answer": {
+    "文件名": [
+      "DSC_7422.JPG",
+      "DSC_7448.JPG",
+      "DSC_7446.JPG",
+      "DSC_7435.JPG",
+      "DSC_7426.JPG",
+      "DSC_7441.JPG",
+      "DSC_7421.JPG",
+      "DSC_7432.JPG"
+    ]
+  },
+  "wrong": [
+    {
+      "文件名": [
+        "DSC_7448.JPG",
+        "DSC_7446.JPG",
+        "DSC_7441.JPG",
+        "DSC_7435.JPG",
+        "DSC_7432.JPG",
+        "DSC_7426.JPG",
+        "DSC_7422.JPG",
+        "DSC_7421.JPG"
+      ]
+    },
+    {
+      "文件名": [
+        "DSC_7422.JPG",
+        "DSC_7421.JPG",
+        "DSC_7448.JPG",
+        "DSC_7446.JPG",
+        "DSC_7435.JPG",
+        "DSC_7426.JPG",
+        "DSC_7441.JPG",
+        "DSC_7432.JPG"
+      ]
+    }
+  ]
+}

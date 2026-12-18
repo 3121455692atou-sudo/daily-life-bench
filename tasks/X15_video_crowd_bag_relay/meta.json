@@ -1,0 +1,11 @@
+{
+  "id": "X15",
+  "slug": "video_crowd_bag_relay",
+  "title": "驿站高峰无色差人群连续错拿包裹追踪",
+  "category": "多模态",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["追踪结果.txt"],
+  "parametrized": true
+}

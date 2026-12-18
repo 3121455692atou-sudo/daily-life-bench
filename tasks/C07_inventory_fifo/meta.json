@@ -1,0 +1,11 @@
+{
+  "id": "C07",
+  "slug": "inventory_fifo",
+  "title": "网店多仓先进先出成本核算",
+  "category": "办公",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["12月成本.csv"],
+  "parametrized": true
+}

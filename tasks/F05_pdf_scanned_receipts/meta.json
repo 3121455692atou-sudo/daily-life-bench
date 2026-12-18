@@ -1,0 +1,11 @@
+{
+  "id": "F05",
+  "slug": "pdf_scanned_receipts",
+  "title": "多页纯图像扫描件PDF报销审核",
+  "category": "多模态",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["报销审核.csv", "审核结论.txt"],
+  "parametrized": true
+}

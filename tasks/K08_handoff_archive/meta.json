@@ -1,0 +1,14 @@
+{
+  "id": "K08",
+  "slug": "handoff_archive",
+  "title": "同一份相册工具，不同电脑导出的交付包不一样",
+  "category": "修电脑",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": [
+    "git",
+    "python3"
+  ],
+  "deliverables": [],
+  "parametrized": true
+}

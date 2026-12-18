@@ -1,0 +1,11 @@
+{
+  "id": "B07",
+  "slug": "paginate_sync",
+  "title": "订单分页同步漏单重复修复",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["sync/client.py", "sync/db.py"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "S09",
+  "slug": "log_error_count",
+  "title": "统计日志级别与 Top 5 报错",
+  "category": "修程序",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["日志统计.txt"],
+  "parametrized": true
+}

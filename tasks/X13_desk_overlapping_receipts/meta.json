@@ -1,0 +1,11 @@
+{
+  "id": "X13",
+  "slug": "desk_overlapping_receipts",
+  "title": "杂乱木桌倾斜叠放多小票俯拍照审核",
+  "category": "多模态",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["桌面小票核对.txt"],
+  "parametrized": true
+}

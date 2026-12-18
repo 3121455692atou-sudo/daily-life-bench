@@ -1,0 +1,11 @@
+{
+  "id": "B05",
+  "slug": "cn_date_parser",
+  "title": "中文相对时间解析器修复",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["parser/cn_time.py"],
+  "parametrized": true
+}

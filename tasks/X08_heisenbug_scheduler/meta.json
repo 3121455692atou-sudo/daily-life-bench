@@ -1,0 +1,11 @@
+{
+  "id": "X08",
+  "slug": "heisenbug_scheduler",
+  "title": "零工单多模块调度计费引擎排错",
+  "category": "修程序",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["schedx/", "data/prod.db"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "A08",
+  "slug": "video_phone",
+  "title": "电脑能放手机放不了的视频转码",
+  "category": "修电脑",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["ffmpeg", "ffprobe"],
+  "deliverables": ["成片_手机版.mp4"],
+  "parametrized": true
+}

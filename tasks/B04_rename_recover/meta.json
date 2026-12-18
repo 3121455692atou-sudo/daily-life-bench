@@ -1,0 +1,11 @@
+{
+  "id": "B04",
+  "slug": "rename_recover",
+  "title": "照片批量改名踩坑恢复",
+  "category": "修程序",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["photos/", "rename_photos.py"],
+  "parametrized": true
+}

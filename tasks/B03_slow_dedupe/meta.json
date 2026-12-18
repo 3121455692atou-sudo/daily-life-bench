@@ -1,0 +1,11 @@
+{
+  "id": "B03",
+  "slug": "slow_dedupe",
+  "title": "联系人合并脚本性能优化",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["tools/merge_contacts.py"],
+  "parametrized": true
+}

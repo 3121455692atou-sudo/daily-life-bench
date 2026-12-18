@@ -1,0 +1,11 @@
+{
+  "id": "X11",
+  "slug": "video_carousel_icon_chaos",
+  "title": "旋转转盘开盖装货纯视觉连续运动追踪",
+  "category": "多模态",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["清点结果.txt"],
+  "parametrized": true
+}

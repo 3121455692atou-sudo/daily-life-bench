@@ -1,0 +1,11 @@
+{
+  "id": "B08",
+  "slug": "sql_report_messy",
+  "title": "电商月度渠道营收 SQL 报表修复",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["report.sql"],
+  "parametrized": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "S05",
+  "slug": "markdown_batch_replace",
+  "title": "Markdown 批量改名与生成目录",
+  "category": "办公",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["项目手册_新版.md"],
+  "parametrized": true
+}

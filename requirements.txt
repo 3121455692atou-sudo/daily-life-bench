@@ -1,0 +1,4 @@
+Pillow>=9.2
+psutil>=5.9
+pypdf
+pymupdf

@@ -1,0 +1,16 @@
+{
+ "id": "K04",
+ "slug": "scan_shift",
+ "title": "扫描台报归档成功，月底关账却找不到原件",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "make",
+  "sh",
+  "tar",
+  "python3"
+ ],
+ "deliverables": [],
+ "parametrized": true
+}

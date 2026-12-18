@@ -1,0 +1,11 @@
+{
+  "id": "S10",
+  "slug": "image_batch_resize",
+  "title": "批量按比例缩放图片",
+  "category": "生活",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["压缩版/"],
+  "parametrized": true
+}

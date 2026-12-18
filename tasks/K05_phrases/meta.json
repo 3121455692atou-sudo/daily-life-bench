@@ -1,0 +1,16 @@
+{
+ "id": "K05",
+ "slug": "phrases",
+ "title": "输对了快捷词，发出去的却是另一家店的旧话术",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "sqlite3",
+  "python3"
+ ],
+ "deliverables": [
+  "快答.db"
+ ],
+ "parametrized": true
+}

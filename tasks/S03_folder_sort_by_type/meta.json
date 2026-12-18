@@ -1,0 +1,11 @@
+{
+  "id": "S03",
+  "slug": "folder_sort_by_type",
+  "title": "按文件类型整理杂乱文件夹",
+  "category": "修电脑",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["已整理/"],
+  "parametrized": true
+}

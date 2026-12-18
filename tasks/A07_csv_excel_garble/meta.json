@@ -1,0 +1,11 @@
+{
+  "id": "A07",
+  "slug": "csv_excel_garble",
+  "title": "三段拼接的乱码客户表转Excel",
+  "category": "办公",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["客户名单.xlsx"],
+  "parametrized": true
+}

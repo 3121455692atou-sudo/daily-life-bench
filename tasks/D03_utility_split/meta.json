@@ -1,0 +1,11 @@
+{
+  "id": "D03",
+  "slug": "utility_split",
+  "title": "合租全年水电与网费结算",
+  "category": "生活",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["结算.csv"],
+  "parametrized": true
+}

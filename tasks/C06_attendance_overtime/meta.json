@@ -1,0 +1,11 @@
+{
+  "id": "C06",
+  "slug": "attendance_overtime",
+  "title": "考勤打卡与加班费核算",
+  "category": "办公",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["加班统计.xlsx"],
+  "parametrized": true
+}

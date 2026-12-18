@@ -1,0 +1,11 @@
+{
+  "id": "F03",
+  "slug": "video_tutorial_steps",
+  "title": "录屏配置动作还原",
+  "category": "多模态",
+  "tier": "噩梦",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["最终配置.json"],
+  "parametrized": true
+}

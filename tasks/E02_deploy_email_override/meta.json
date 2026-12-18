@@ -1,0 +1,11 @@
+{
+  "id": "E02",
+  "slug": "deploy_email_override",
+  "title": "按最新邮件改生产配置",
+  "category": "信息",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3", "git"],
+  "deliverables": ["service/config/production.json", "service/.env.production"],
+  "parametrized": true
+}

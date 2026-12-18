@@ -1,0 +1,11 @@
+{
+  "id": "X04",
+  "slug": "stealth_policy_payroll",
+  "title": "多源冲突制度下的薪资与调岗离职精算",
+  "category": "办公",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["11月薪资终稿.csv"],
+  "parametrized": true
+}

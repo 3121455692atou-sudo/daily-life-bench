@@ -1,0 +1,11 @@
+{
+  "id": "D01",
+  "slug": "iit_bonus",
+  "title": "个税年度汇算与年终奖计税",
+  "category": "生活",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["个税.txt"],
+  "parametrized": true
+}

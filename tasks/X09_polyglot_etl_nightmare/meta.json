@@ -1,0 +1,11 @@
+{
+  "id": "X09",
+  "slug": "polyglot_etl_nightmare",
+  "title": "六源跨格式老系统脏数据汇总管道修复",
+  "category": "修程序",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["etl/", "output/daily_summary.csv"],
+  "parametrized": true
+}

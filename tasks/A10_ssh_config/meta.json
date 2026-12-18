@@ -1,0 +1,11 @@
+{
+  "id": "A10",
+  "slug": "ssh_config",
+  "title": "公司换跳板机后修好乱套的 SSH 配置",
+  "category": "修电脑",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["ssh"],
+  "deliverables": ["home/.ssh/config"],
+  "parametrized": true
+}

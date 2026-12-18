@@ -1,0 +1,14 @@
+{
+ "id": "K03",
+ "slug": "frontdesk_history",
+ "title": "前台同步以后，再也印不出昨天确认过的入住卡",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "git",
+  "python3"
+ ],
+ "deliverables": [],
+ "parametrized": true
+}

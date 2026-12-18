@@ -1,0 +1,11 @@
+{
+  "id": "B09",
+  "slug": "split_rounding",
+  "title": "发票多部门分摊舍入差一两分钱",
+  "category": "修程序",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["billing/split.py", "billing/export.py"],
+  "parametrized": true
+}

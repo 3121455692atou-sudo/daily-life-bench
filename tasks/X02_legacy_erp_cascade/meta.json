@@ -1,0 +1,11 @@
+{
+  "id": "X02",
+  "slug": "legacy_erp_cascade",
+  "title": "接盘遗留 ERP 多模块级联排错",
+  "category": "修程序",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["erp/", "data/erp.db"],
+  "parametrized": true
+}

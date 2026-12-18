@@ -1,0 +1,11 @@
+{
+  "id": "S07",
+  "slug": "extract_contacts_regex",
+  "title": "批量提取手机号和邮箱",
+  "category": "信息",
+  "tier": "简单",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["手机号.txt", "邮箱.txt"],
+  "parametrized": true
+}

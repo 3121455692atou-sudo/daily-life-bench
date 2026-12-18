@@ -1,0 +1,11 @@
+{
+  "id": "C03",
+  "slug": "contract_extract",
+  "title": "合同关键条款提取与汇总",
+  "category": "办公",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["合同台账.xlsx"],
+  "parametrized": true
+}

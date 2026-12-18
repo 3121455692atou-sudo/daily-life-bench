@@ -1,0 +1,11 @@
+{
+  "id": "X14",
+  "slug": "video_dual_cam_handoff",
+  "title": "双机位无时钟监控跨房间包裹交接追踪",
+  "category": "多模态",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL", "ffmpeg", "ffprobe"],
+  "deliverables": ["交接追踪.txt"],
+  "parametrized": true
+}

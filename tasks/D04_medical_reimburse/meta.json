@@ -1,0 +1,11 @@
+{
+  "id": "D04",
+  "slug": "medical_reimburse",
+  "title": "医保报销与大病二次报销核算",
+  "category": "生活",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["报销.csv", "汇总.txt"],
+  "parametrized": true
+}

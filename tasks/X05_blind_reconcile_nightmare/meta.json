@@ -1,0 +1,11 @@
+{
+  "id": "X05",
+  "slug": "blind_reconcile_nightmare",
+  "title": "零剧透 Q3 财务黑盒全面复核",
+  "category": "办公",
+  "tier": "地狱",
+  "time_limit_min": 30,
+  "requires": ["python3", "PIL"],
+  "deliverables": ["复核结果.txt"],
+  "parametrized": true
+}

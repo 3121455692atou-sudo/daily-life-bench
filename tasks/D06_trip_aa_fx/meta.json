@@ -1,0 +1,11 @@
+{
+  "id": "D06",
+  "slug": "trip_aa_fx",
+  "title": "出国旅行 AA 算账",
+  "category": "生活",
+  "tier": "棘手",
+  "time_limit_min": 30,
+  "requires": ["python3"],
+  "deliverables": ["结算.csv", "转账方案.txt"],
+  "parametrized": true
+}

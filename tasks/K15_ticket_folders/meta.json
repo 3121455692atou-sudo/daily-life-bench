@@ -1,0 +1,16 @@
+{
+ "id": "K15",
+ "slug": "ticket_folders",
+ "title": "洗衣店换电脑，取衣单能开了，扫旧票却出了另一袋衣服",
+ "category": "修电脑",
+ "tier": "地狱",
+ "time_limit_min": 30,
+ "requires": [
+  "python3"
+ ],
+ "deliverables": [
+  "可用/东街.db",
+  "可用/西街.db"
+ ],
+ "parametrized": true
+}
