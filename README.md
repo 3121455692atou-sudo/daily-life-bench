@@ -18,7 +18,7 @@
 
 ## 怎么用
 
-需要 Python 3.11 以上。判分时会运行交上来的代码，所以放在隔离环境里跑：macOS 用系统自带的 sandbox-exec，Linux 要装 bubblewrap。没有在 Windows 上测过。部分题还要用到 git、ssh、make、ffmpeg 和 ffprobe。
+需要 Python 3.11 以上。判分时会运行交上来的代码，所以放在隔离环境里跑：macOS 用系统自带的 sandbox-exec，Linux 要装 bubblewrap。没有在 Windows 上测过。部分题还要用到 git、ssh、make、sqlite3、unzip、ffmpeg 和 ffprobe。Linux 还要装中文字体，比如 `fonts-noto-cjk`，不然要画图的题生成不了。
 
 ```sh
 pip install -r requirements.txt

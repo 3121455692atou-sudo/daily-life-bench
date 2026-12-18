@@ -44,6 +44,22 @@ def clean_env(root: Path) -> dict:
     }
 
 
+def interpreter_aliases() -> list[Path]:
+    """uv 建的环境会经过 cpython-3.13-… 这类目录链接找到 Python，隔离箱里也要有这一层。
+
+    只收指向同一个 Python 安装目录的链接，不会把主目录等位置带进去。"""
+    base = Path(sys.base_prefix).resolve()
+    link, out = Path(sys.executable), []
+    for _ in range(8):
+        if not link.is_symlink():
+            break
+        link = link.parent / os.readlink(link)
+        home = link.parent.parent
+        if home != base and home.resolve() == base:
+            out.append(home)
+    return out
+
+
 def confined(cmd: list[str], root: Path, cwd: Path, readonly=(), *, client=False, port=None) -> list[str]:
     """Mount runtime files and one job only. Client needs API access; grader has no network."""
     root = root.resolve()
@@ -60,6 +76,7 @@ def confined(cmd: list[str], root: Path, cwd: Path, readonly=(), *, client=False
             "/opt/homebrew",
             sys.base_prefix,
             sys.prefix,
+            *interpreter_aliases(),
             *readonly,
         )
     ]
